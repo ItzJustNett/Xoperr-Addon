@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "xoperr-addon",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "Xoperr Addon",
+  "description": "A premium Meteor Client addon by Xoperr",
   "authors": [
-    "seasnail"
+    "Xoperr"
   ],
   "contact": {
-    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+    "sources": "https://github.com/Xoperr/xoperr-addon"
   },
-  "icon": "assets/template/icon.png",
+  "icon": "assets/xoperr/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "com.example.addon.AddonTemplate"
+      "com.xoperr.addon.XoperrAddon"
     ]
   },
   "mixins": [
-    "addon-template.mixins.json"
+    "xoperr-addon.mixins.json"
   ],
   "custom": {
-    "meteor-client:color": "225,25,25"
+    "meteor-client:color": "255,100,0"
   },
   "depends": {
     "java": ">=21",
